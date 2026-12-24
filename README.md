@@ -5,10 +5,17 @@ of 3+ years in enterprise IT (CCNA, SSCP, AWS Cloud Practitioner).
 
 ## Current focus
 
+- CCNA renewal and TryHackMe Advent of Cyber 2026 (in progress)
 - TryHackMe SOC Level 1 path
 - SC-500 (Microsoft Cloud and AI Security Engineer) prep
 - AWS Security Specialty (upcoming)
 - AI/LLM security — OWASP LLM Top 10, local model testing
+
+## Recent lab notes
+
+- [Troubleshooting SSH over direct Ethernet](labs/ssh-troubleshooting.md) — tracing two different errors to two separate causes
+- [Project 001 — Ubuntu Server](labs/ubuntu-server.md) — VirtualBox, remote access and Linux permissions
+- [Testing three local models with Ollama](labs/local-models.md) — checking whether structured answers were correct
 
 ## What's in this repo
 
