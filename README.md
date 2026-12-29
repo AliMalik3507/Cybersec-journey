@@ -11,6 +11,11 @@ of 3+ years in enterprise IT (CCNA, SSCP, AWS Cloud Practitioner).
 - AWS Security Specialty (upcoming)
 - AI/LLM security — OWASP LLM Top 10, local model testing
 
+## Engineering notebook
+
+- [CCNA renewal study notes](ccna-renewal/README.md) — DNS, network automation, AI agents, cloud monitoring and VPNs
+- [Cisco CML: when DNS needs TCP](Cisco-CML/README.md) — proposed experiment with a topology, predictions and rollback plan
+
 ## Recent lab notes
 
 - [Troubleshooting SSH over direct Ethernet](labs/ssh-troubleshooting.md) — tracing two different errors to two separate causes
