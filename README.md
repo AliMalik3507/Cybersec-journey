@@ -13,6 +13,8 @@ of 3+ years in enterprise IT (CCNA, SSCP, AWS Cloud Practitioner).
 
 ## Engineering notebook
 
+- [The Foundation](the-foundation/README.md) — what I’m building with Omnitrix, who inspired it and how I’ll test it
+
 - [Project backlog](projects/README.md) — eight ideas, from a DNS lab to a tested AI workflow
 
 - [CCNA renewal study notes](ccna-renewal/README.md) — DNS, network automation, AI agents, cloud monitoring and VPNs
