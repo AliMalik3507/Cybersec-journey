@@ -26,6 +26,8 @@ My framework for working with AI: ask a better question, weigh the engineering t
 
 ## From notes to lab results
 
+[Explore the project backlog](../projects/README.md) to see which ideas can share a lab, what to test first and what evidence to collect.
+
 The **Notebook** sections summarize my handwritten pages. The explanations and proposed tests expand on them. A plan is not a result. My first [Cisco CML test plan](../Cisco-CML/README.md) turns the DNS question into an experiment.
 
 For each new entry: **What did I learn? · What is still unclear? · How could I test it? · What did I observe?** Link the write-up when there is evidence. Keep raw notes, private configurations and credentials out of the journal.
